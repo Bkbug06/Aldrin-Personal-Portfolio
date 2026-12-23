@@ -1,0 +1,699 @@
+{
+  "_note": "Public facts only. The website build reads this file and nothing else. Resume-only details live in profile.private.json.",
+  "name": "Aldrin John Dapetilla",
+  "title": "Web Designer & WordPress Developer",
+  "location": "Davao del Norte, Philippines",
+  "country": "PH",
+  "siteUrl": "https://aldrin-hire-now.vercel.app",
+  "email": "ajmdapetilla.06@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/aldrin-john-dapetilla-182838331/",
+  "whatsapp": "https://wa.me/639605197762",
+  "github": null,
+  "formEndpoint": "https://formsubmit.co/ajax/ajmdapetilla.06@gmail.com",
+  "agency": {
+    "name": "Quiet Studio Marketing",
+    "url": "https://www.quietstudiomarketing.com/"
+  },
+  "availability": "Open to full-time, part-time and project work",
+  "education": {
+    "degree": "Bachelor of Science in Entrepreneurship",
+    "status": "In progress",
+    "school": "Santo Tomas College of Agriculture, Sciences and Technology (STCAST)"
+  },
+  "experience": [
+    {
+      "id": "quiet",
+      "title": "Founder and Web Designer",
+      "company": "Quiet Studio Marketing",
+      "dates": "2023 – Present",
+      "type": "Self-employed",
+      "bullets": [
+        "Founded and run a web design and local SEO studio serving US roofers and home service companies.",
+        "Set the service scope, fixed pricing and client process, from the first website audit through launch.",
+        "Maintain the studio's own website, covering services, pricing and common client questions."
+      ],
+      "tech": [
+        "WordPress",
+        "Elementor",
+        "HTML",
+        "CSS"
+      ]
+    },
+    {
+      "id": "ccm",
+      "title": "Web Designer",
+      "company": "Creative Church Marketing",
+      "dates": "2023 – Present",
+      "type": "Agency",
+      "bullets": [
+        "Design and build church websites in WordPress around the steps visitors take: plan a visit, watch a sermon, give.",
+        "Build page layouts that church staff can edit without a developer.",
+        "Apply on-page SEO and keep branding consistent across each church's site."
+      ],
+      "tech": [
+        "WordPress",
+        "Elementor",
+        "On-page SEO"
+      ]
+    },
+    {
+      "id": "lawn",
+      "title": "Web Designer",
+      "company": "Lawn and Land Marketing",
+      "dates": "2023 – 2025",
+      "type": "Agency",
+      "bullets": [
+        "Designed and managed WordPress websites for landscaping and outdoor service businesses.",
+        "Prepared site content and copy to support lead generation campaigns.",
+        "Organized service and service-area pages with clear estimate requests and call buttons."
+      ],
+      "tech": [
+        "WordPress",
+        "Service-area pages",
+        "Content"
+      ]
+    },
+    {
+      "id": "freelance",
+      "title": "Freelance Web Designer and Web Design Virtual Assistant",
+      "company": "Independent",
+      "dates": "Nov 2023 – Present",
+      "type": "Freelance",
+      "bullets": [
+        "Build responsive WordPress websites in Elementor and Avada for international clients.",
+        "Handle content updates, layout fixes, theme and plugin setup, and general site maintenance.",
+        "Create landing pages, location pages and FAQ content that follow each client's brand."
+      ],
+      "tech": [
+        "WordPress",
+        "Elementor",
+        "Avada"
+      ]
+    },
+    {
+      "id": "transcom",
+      "title": "Customer Service Representative",
+      "company": "Transcom (Xfinity account)",
+      "dates": "Nov 2022 – 2024",
+      "type": "Full-time",
+      "bullets": [
+        "Resolved billing questions and technical support issues for US telecommunications customers.",
+        "Worked to targets for retention, sales and first-call resolution."
+      ],
+      "tech": []
+    },
+    {
+      "id": "emz",
+      "title": "Restaurant Manager and Content Manager",
+      "company": "Emz Brew",
+      "dates": null,
+      "type": null,
+      "bullets": [
+        "Managed the restaurant and was responsible for its content."
+      ],
+      "tech": []
+    }
+  ],
+  "projects": [
+    {
+      "slug": "holden-roofing",
+      "name": "Holden Roofing",
+      "industry": "Roofing",
+      "place": "Austin, Texas",
+      "type": "Location page",
+      "url": "https://holdenroofing.com/locations/austin/",
+      "platform": "WordPress, custom theme",
+      "role": "Design and build",
+      "line": "A long-form city page built inside the company's existing WordPress theme.",
+      "challenge": "The company needed a page that could answer an Austin homeowner's questions about a new roof, without changing how the rest of the live site looked or worked.",
+      "did": [
+        "Designed the page layout and section order",
+        "Built it inside the existing custom theme",
+        "Structured the content for one city and the towns around it"
+      ],
+      "decisions": "The page opens with the reasons to trust the company, then takes homeowner questions in the order they tend to come up: is the damage real, what will it cost, how long will it take. Repair and storm work are kept apart, because those visitors need different answers.",
+      "seo": "One page for one place, with local neighborhoods, storm history, permit information and a question-and-answer section.",
+      "conversion": "Free inspection, phone and text-a-photo prompts repeat through the page, so a reader can act wherever they stop.",
+      "deliverables": [
+        "Austin location page",
+        "Reusable page sections",
+        "Local FAQ content layout"
+      ]
+    },
+    {
+      "slug": "trueworks-roofing",
+      "name": "TrueWorks Roofing",
+      "industry": "Roofing",
+      "place": "Houston, Texas",
+      "type": "Company website",
+      "url": "https://trueworksroofing.com/",
+      "platform": "WordPress, Elementor",
+      "role": "Web designer",
+      "line": "An Elementor website with 20 service-area pages across Greater Houston.",
+      "challenge": "Greater Houston is many separate towns and neighborhoods. The site had to speak to each one while staying easy to maintain as a single website.",
+      "did": [
+        "Worked on the site's page design in Elementor",
+        "Used shared layouts across service-area pages",
+        "Organized the residential, commercial and materials menu"
+      ],
+      "decisions": "Shared layouts keep 20 area pages consistent. The menu separates residential work, commercial work and materials, so visitors do not have to learn roofing terms to find their page.",
+      "seo": "Separate pages for areas such as Katy, Cypress, Sugar Land and The Woodlands, all linked from one Service Areas menu.",
+      "conversion": "A short quote form asks for the service and property type first. The call button stays in the header.",
+      "deliverables": [
+        "Elementor page layouts",
+        "Service-area page system",
+        "Service menu structure"
+      ]
+    },
+    {
+      "slug": "wise-builders",
+      "name": "Wise Builders Roofing and Renovations",
+      "industry": "Roofing and remodeling",
+      "place": "Mobile and Foley, Alabama",
+      "type": "Lead generation website",
+      "url": "https://wisebuildersrnr.com/",
+      "platform": "WordPress, Elementor Pro, custom HTML and CSS",
+      "role": "Design, build and ongoing support",
+      "line": "One website for a contractor that sells both roofs and remodels from two offices.",
+      "challenge": "Roofing and remodeling attract different buyers. The site needed room for both, plus two offices and the communities each one covers.",
+      "did": [
+        "Designed and built the site",
+        "Created a reusable set of page sections",
+        "Built location pages",
+        "Provided ongoing support"
+      ],
+      "decisions": "A reusable section system keeps new service and location pages quick to build and visually consistent. Remodeling, roofing, commercial and accessibility-grant work each have their own menu entry.",
+      "seo": "Each office has its own page and lists the communities it serves. Services have their own pages instead of sharing one.",
+      "conversion": "The header stays in view with the phone number, and the consultation form appears near the top and again at the end.",
+      "deliverables": [
+        "Full website",
+        "Reusable section system",
+        "Location and service pages",
+        "Ongoing updates"
+      ]
+    },
+    {
+      "slug": "ockerman-groundwork",
+      "name": "Ockerman Groundwork",
+      "industry": "Excavation and concrete",
+      "place": "Grand Blanc, Michigan",
+      "type": "Company website",
+      "url": "https://ockermangroundwork.com/",
+      "platform": "WordPress, Avada",
+      "role": "Web designer",
+      "via": "Lawn and Land Marketing",
+      "line": "A contractor site that sorts more than a dozen services into three clear groups.",
+      "challenge": "Excavation and concrete cover a long list of jobs, from septic systems to garage floors. Homeowners and commercial buyers both need to find theirs quickly.",
+      "did": [
+        "Worked on the website as part of the agency's team"
+      ],
+      "decisions": "Services are grouped as excavation, commercial concrete and residential concrete, so visitors choose a category before they see the detail.",
+      "seo": "Separate service pages and pages for the towns the company covers.",
+      "conversion": "The free estimate request and call button sit together at the top of the page.",
+      "deliverables": [
+        "WordPress website"
+      ]
+    },
+    {
+      "slug": "quest-church",
+      "name": "Quest Church",
+      "industry": "Church",
+      "place": "Gotha, Florida",
+      "type": "Church website",
+      "url": "https://questpc.org/",
+      "platform": "WordPress, Elementor",
+      "role": "Web designer",
+      "via": "Creative Church Marketing",
+      "line": "A church website that puts planning a first visit ahead of everything else.",
+      "challenge": "A church site has two audiences. First-time guests want to know what to expect, and members want events, groups and giving.",
+      "did": [
+        "Worked on the website as part of the agency's team"
+      ],
+      "decisions": "The menu puts planning a visit first. Groups, events, sermons and giving each have their own place for people who already attend.",
+      "seo": "Location, service information and ministries are written as readable page text, supported by a map.",
+      "conversion": "\"Plan your visit\" appears several times down the page, next to the content that prepares someone for it.",
+      "deliverables": [
+        "WordPress website"
+      ]
+    },
+    {
+      "slug": "better-covenant-ministries",
+      "name": "Better Covenant Ministries",
+      "industry": "Church",
+      "place": "Montgomery, Alabama",
+      "type": "Church website",
+      "url": "https://bcm4him.org",
+      "platform": "WordPress, Elementor",
+      "role": "Web designer",
+      "via": "Creative Church Marketing",
+      "line": "A home for sermons, membership classes, ministries and online giving.",
+      "challenge": "The church runs many activities. The site had to make them easy to find without burying the welcome.",
+      "did": [
+        "Worked on the website as part of the agency's team"
+      ],
+      "decisions": "The home page moves from the mission to ministries, leadership and the latest sermon, and each block leads to one next step.",
+      "seo": "Ministries, sermons and contact details have their own pages under a descriptive menu.",
+      "conversion": "Visiting, registering for the membership class, joining the newsletter and giving each have a clear button.",
+      "deliverables": [
+        "WordPress website"
+      ]
+    }
+  ],
+  "lab": [
+    {
+      "name": "JobDesk",
+      "status": "Prototype",
+      "stage": "Stage 3 of 7 works",
+      "text": "A web app that runs on my own computer and organizes a job search. It collects job posts, scores how well each one fits, and drafts a resume, letter and answers for me to review. It never submits an application; I do that myself. Claude Code wrote most of the code to my specification.",
+      "works": "Job feed, drafts, application tracker and dashboard, tested with sample data",
+      "next": "A live run on the job site, email follow-ups, a daily search"
+    },
+    {
+      "name": "ClipForge",
+      "status": "Prototype",
+      "stage": "Stage 1 of 9 works",
+      "text": "A local Windows tool, written in Python, for turning long videos into short vertical clips. It reads a campaign's written rules, uses Claude to turn them into a checklist, and flags any rule whose supporting quote is not in the original text. Nothing is rendered without approval.",
+      "works": "Setup check, campaign folders, rules to checklist",
+      "next": "Video import, transcripts, clip rendering"
+    },
+    {
+      "name": "This portfolio",
+      "status": "In use",
+      "stage": "Working",
+      "text": "One file of checked facts produces this website and my resumes, so a date or job title changes in one place. Claude Code wrote much of the code under my direction.",
+      "works": "Website, resumes in PDF and Word",
+      "next": "More case studies"
+    }
+  ],
+  "expertise": [
+    {
+      "id": "web",
+      "title": "Web design and development",
+      "value": "A site that looks right on every screen and that your team can keep updated.",
+      "text": "This is most of my work: new sites, redesigns, landing pages and the upkeep that follows.",
+      "skills": [
+        "Website design",
+        "WordPress development",
+        "Responsive layouts",
+        "Landing pages",
+        "Redesigns",
+        "Maintenance and troubleshooting",
+        "Content implementation"
+      ],
+      "tools": [
+        "WordPress",
+        "Elementor",
+        "Avada",
+        "Figma",
+        "HTML",
+        "CSS"
+      ],
+      "projects": [
+        "wise-builders",
+        "trueworks-roofing"
+      ]
+    },
+    {
+      "id": "seo",
+      "title": "SEO and search visibility",
+      "value": "Pages that match what people in each town are searching for.",
+      "text": "I build SEO into the page structure: one clear topic per page, sensible headings and links between related services.",
+      "skills": [
+        "On-page SEO",
+        "Service-area pages",
+        "Location pages",
+        "FAQ pages",
+        "Internal linking"
+      ],
+      "tools": [
+        "WordPress"
+      ],
+      "projects": [
+        "holden-roofing",
+        "trueworks-roofing"
+      ]
+    },
+    {
+      "id": "cro",
+      "title": "Conversion-focused design",
+      "value": "Visitors always know how to call, book or ask for a quote.",
+      "text": "I place the phone number, form and next step where a visitor is ready for them, then remove what gets in the way.",
+      "skills": [
+        "Call-to-action placement",
+        "Quote and contact forms",
+        "Click-to-call",
+        "Mobile-first page flow"
+      ],
+      "tools": [
+        "Elementor",
+        "HTML",
+        "CSS"
+      ],
+      "projects": [
+        "wise-builders",
+        "ockerman-groundwork"
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI-assisted development",
+      "value": "Faster drafts and builds, with a person checking the result.",
+      "text": "I use Claude to draft, build and review. I decide what ships, and I test it first.",
+      "skills": [
+        "AI-assisted coding",
+        "Prompt writing",
+        "Content drafting with review"
+      ],
+      "tools": [
+        "Claude",
+        "Claude Code"
+      ],
+      "projects": []
+    },
+    {
+      "id": "crm",
+      "title": "CRM and lead management",
+      "value": "Inquiries that reach the right person instead of a forgotten inbox.",
+      "text": "I build the forms that capture leads today. Follow-up automation and CRM setup are what I am learning next.",
+      "skills": [
+        "Lead capture forms"
+      ],
+      "learning": [
+        "CRM setup",
+        "Automated follow-up"
+      ],
+      "tools": [],
+      "projects": [
+        "wise-builders"
+      ]
+    },
+    {
+      "id": "data",
+      "title": "Analytics and performance",
+      "value": "Changes based on what visitors do, not on guesses.",
+      "text": "I check speed, mobile layout, links and forms before launch. Measurement and reporting are areas I am building up.",
+      "skills": [
+        "Pre-launch testing",
+        "Mobile and speed checks"
+      ],
+      "learning": [
+        "Google Analytics 4",
+        "Search Console",
+        "Conversion tracking"
+      ],
+      "tools": [],
+      "projects": []
+    }
+  ],
+  "stack": [
+    [
+      "Design",
+      [
+        "Figma"
+      ]
+    ],
+    [
+      "Development",
+      [
+        "HTML",
+        "CSS"
+      ]
+    ],
+    [
+      "CMS and builders",
+      [
+        "WordPress",
+        "Elementor",
+        "Avada",
+        "Framer"
+      ]
+    ],
+    [
+      "SEO",
+      [
+        "On-page SEO",
+        "Location pages",
+        "FAQ content"
+      ]
+    ],
+    [
+      "AI",
+      [
+        "Claude",
+        "Claude Code"
+      ]
+    ],
+    [
+      "Currently learning",
+      [
+        "AI automation",
+        "AI search visibility",
+        "CRM workflows",
+        "Analytics",
+        "Webflow"
+      ]
+    ]
+  ],
+  "process": [
+    [
+      "Research and discovery",
+      "I read the brief, review the current site and ask what a good lead looks like for the business.",
+      "Claude helps me summarize notes and list gaps. I confirm the facts with you."
+    ],
+    [
+      "Strategy and planning",
+      "We agree on pages, content, timeline and what is out of scope.",
+      "AI drafts page outlines. I decide the structure."
+    ],
+    [
+      "Design",
+      "Wireframes come first, then the visual design, reviewed before anything is built.",
+      "Design decisions stay with me."
+    ],
+    [
+      "Development",
+      "I build responsive pages on a staging link so you can follow progress.",
+      "Claude Code helps write and check custom code. I read it before it goes in."
+    ],
+    [
+      "Optimization and testing",
+      "I test phones, browsers, forms, links, speed and on-page SEO.",
+      "AI helps me spot missed cases. I test on the real page."
+    ],
+    [
+      "Launch and ongoing support",
+      "I help with launch, hand over documentation and stay available for updates.",
+      "Support comes from me, not a bot."
+    ]
+  ],
+  "agencies": [
+    [
+      "White-label work",
+      "I work under your name and leave client contact to you if you prefer."
+    ],
+    [
+      "Your process",
+      "I follow your SOPs, project tools and brand guidelines instead of bringing my own."
+    ],
+    [
+      "Several sites at once",
+      "I have managed and built more than 40 websites."
+    ],
+    [
+      "Clear communication",
+      "I have also handled a US customer service account, so updates and hard conversations are familiar ground."
+    ]
+  ],
+  "faq": [
+    [
+      "Who is Aldrin John Dapetilla?",
+      "Aldrin John Dapetilla is a web designer and WordPress developer based in Davao del Norte, Philippines. He has managed and built more than 40 websites, mostly for churches, roofers, landscapers and other service businesses, and he founded Quiet Studio Marketing."
+    ],
+    [
+      "What services does he provide?",
+      "Website design, WordPress development, redesigns, landing pages, location and service-area pages, on-page SEO and website maintenance."
+    ],
+    [
+      "What website platforms does he use?",
+      "Mainly WordPress with Elementor. More than 30 of his websites were built in Elementor. He also works with Avada, custom HTML and CSS, and Framer."
+    ],
+    [
+      "Does he work with international agencies?",
+      "Yes. His agency work includes Creative Church Marketing and Lawn and Land Marketing, which serve clients in the United States."
+    ],
+    [
+      "Does he provide white-label development?",
+      "Yes. He can work under an agency's name, follow its process and keep client details confidential."
+    ],
+    [
+      "How does he use AI in web development?",
+      "He uses Claude and Claude Code to draft content, write and review code, and check for missed cases. He makes the design decisions and tests every page himself."
+    ],
+    [
+      "Is he available for remote work?",
+      "Yes. He is open to full-time, part-time and project-based remote work, and his hours can overlap with the US working day."
+    ]
+  ],
+  "categories": {
+    "roof": "Roofing and home services",
+    "land": "Landscaping and outdoor",
+    "church": "Churches and ministries"
+  },
+  "sites": [
+    {
+      "id": "holden-roofing",
+      "name": "Holden Roofing",
+      "short": "Holden",
+      "url": "https://holdenroofing.com/locations/austin/",
+      "cat": "roof",
+      "where": "Roofing company, Texas",
+      "desc": "A long-form city page built inside the company's existing WordPress theme.",
+      "platform": "WordPress, custom theme",
+      "case": true
+    },
+    {
+      "id": "wise-builders",
+      "name": "Wise Builders Roofing and Renovations",
+      "short": "Wise Builders",
+      "url": "https://wisebuildersrnr.com/",
+      "cat": "roof",
+      "where": "Roofing and renovations, Alabama",
+      "desc": "One website for a contractor that sells both roofs and remodels from two offices.",
+      "platform": "WordPress, Elementor Pro, custom HTML and CSS",
+      "case": true
+    },
+    {
+      "id": "trueworks-roofing",
+      "name": "TrueWorks Roofing",
+      "short": "TrueWorks",
+      "url": "https://trueworksroofing.com/",
+      "cat": "roof",
+      "where": "Roofing company, Houston",
+      "desc": "An Elementor website with 20 service-area pages across Greater Houston.",
+      "platform": "WordPress, Elementor",
+      "case": true
+    },
+    {
+      "id": "tampa",
+      "name": "All Around Tampa Pavers",
+      "short": "Tampa Pavers",
+      "url": "https://allaroundtampa.com/",
+      "cat": "roof",
+      "where": "Paver services, Tampa",
+      "desc": "A service website organized around what customers search for, with local SEO built in.",
+      "platform": "Avada",
+      "case": false
+    },
+    {
+      "id": "ockerman-groundwork",
+      "name": "Ockerman Groundwork",
+      "short": "Ockerman",
+      "url": "https://ockermangroundwork.com/",
+      "cat": "land",
+      "where": "Excavation and concrete, Michigan",
+      "desc": "A contractor site that sorts more than a dozen services into three clear groups.",
+      "platform": "WordPress, Avada",
+      "case": true
+    },
+    {
+      "id": "brothers",
+      "name": "Brothers Outdoor Services",
+      "short": "Brothers",
+      "url": "https://brothersoutdoorservices.com/",
+      "cat": "land",
+      "where": "Landscaping company",
+      "desc": "A landscaping website with local service content and an easy way to request a quote.",
+      "platform": "Avada",
+      "case": false
+    },
+    {
+      "id": "precision",
+      "name": "Precision Landscape Management",
+      "short": "Precision",
+      "url": "https://www.precisionlandscapega.com/",
+      "cat": "land",
+      "where": "Landscape management, Georgia",
+      "desc": "Service pages for turf care and landscaping, each ending in a simple inquiry form.",
+      "platform": "WordPress",
+      "case": false
+    },
+    {
+      "id": "quest-church",
+      "name": "Quest Church",
+      "short": "Quest Church",
+      "url": "https://questpc.org/",
+      "cat": "church",
+      "where": "Church, Florida",
+      "desc": "A church website that puts planning a first visit ahead of everything else.",
+      "platform": "WordPress, Elementor",
+      "case": true
+    },
+    {
+      "id": "better-covenant-ministries",
+      "name": "Better Covenant Ministries",
+      "short": "Better Covenant",
+      "url": "https://bcm4him.org",
+      "cat": "church",
+      "where": "Church, Alabama",
+      "desc": "A home for sermons, membership classes, ministries and online giving.",
+      "platform": "WordPress, Elementor",
+      "case": true
+    },
+    {
+      "id": "word-church",
+      "name": "The Word Church LA",
+      "short": "Word Church",
+      "url": "https://wordchurchla.com/",
+      "cat": "church",
+      "where": "Church, Los Angeles",
+      "desc": "A church website with an embedded livestream, so members can watch from anywhere.",
+      "platform": "Elementor",
+      "case": false
+    },
+    {
+      "id": "reach-city",
+      "name": "Reach City Church",
+      "short": "Reach City",
+      "url": "http://reachcity.tv/",
+      "cat": "church",
+      "where": "Church",
+      "desc": "A church website with an online campus panel that brings services and next steps together.",
+      "platform": "Elementor",
+      "case": false
+    },
+    {
+      "id": "bridge",
+      "name": "The Bridge North County",
+      "short": "The Bridge",
+      "url": "https://thebridgenoco.com/",
+      "cat": "church",
+      "where": "Church, North County",
+      "desc": "A responsive church website, built to work as well on a phone as on a desktop.",
+      "platform": "Elementor",
+      "case": false
+    },
+    {
+      "id": "city-of-light",
+      "name": "City of Light Church",
+      "short": "City of Light",
+      "url": "https://mycityoflight.com/",
+      "cat": "church",
+      "where": "Church",
+      "desc": "A video introduction, a virtual tour of the building and a newsletter signup for new visitors.",
+      "platform": "Elementor",
+      "case": false
+    },
+    {
+      "id": "rn-global",
+      "name": "RN Global",
+      "short": "RN Global",
+      "url": "https://rnglobal.org/",
+      "cat": "church",
+      "where": "Ministry",
+      "desc": "A ministry website built around three clear parts that explain what the group does.",
+      "platform": "Elementor",
+      "case": false
+    }
+  ],
+  "photo": "aldrin-seated.webp"
+}

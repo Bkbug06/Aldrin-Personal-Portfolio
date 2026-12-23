@@ -1,0 +1,9 @@
+node_modules
+site/dist/
+.vercel/
+.env*
+
+# Private resume material never belongs in this public repository
+data/profile.private.json
+resumes/*
+!resumes/Aldrin-John-Dapetilla-Portfolio-Resume.pdf
